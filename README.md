@@ -27,14 +27,14 @@
 <a href="mailto:sanjeet.jaysee@gmail.com">
   <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" />
 </a>
-<a href="https://github.com/SanjeetPersonal">
+<a href="https://github.com/SanjeetJayaseelan">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=SanjeetPersonal&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/SanjeetPersonal?label=Followers&style=for-the-badge&color=8B5CF6&labelColor=0d1117&logo=github" />
+<img src="https://komarev.com/ghpvc/?username=SanjeetJayaseelan&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/SanjeetJayaseelan?label=Followers&style=for-the-badge&color=8B5CF6&labelColor=0d1117&logo=github" />
 <img src="https://img.shields.io/badge/Public_Repos-18-8B5CF6?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" />
 
 </div>
@@ -43,7 +43,7 @@
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> About Me
 
-<img align="right" width="38%" src="https://github-readme-stats.vercel.app/api?username=SanjeetPersonal&show_icons=true&count_private=true&hide_border=true&title_color=8B5CF6&icon_color=A78BFA&text_color=c9d1d9&bg_color=0d1117" />
+<img align="right" width="38%" src="https://github-readme-stats.vercel.app/api?username=SanjeetJayaseelan&show_icons=true&count_private=true&hide_border=true&title_color=8B5CF6&icon_color=A78BFA&text_color=c9d1d9&bg_color=0d1117" />
 
 Software engineer focused on building **production-grade AI/ML systems** and **full-stack products** end to end — from data pipelines and model evaluation to the web interfaces that ship them.
 
@@ -114,7 +114,7 @@ Feature-based ML pipeline measuring how ECG arrhythmia classifiers generalize ac
 | **Performance** | Quantifies accuracy drop under distribution shift |
 | **Security** | Fully reproducible, de-identified public research data |
 | **Impact** | Isolates *why* clinical ML models fail to transfer between hospitals |
-| **Repository** | [ECG-cross-dataset-generalization](https://github.com/SanjeetPersonal/ECG-cross-dataset-generalization) |
+| **Repository** | [ECG-cross-dataset-generalization](https://github.com/SanjeetJayaseelan/ECG-cross-dataset-generalization) |
 
 A rigorous study of a real problem in clinical ML: models that look strong on one dataset collapse on another. The control experiment separates true population/label shift from artifacts caused by differing sampling rates.
 
@@ -134,7 +134,7 @@ Compliance and governance infrastructure for **healthcare AI vendors** — the o
 | **Performance** | Automated policy and governance workflows |
 | **Security** | Built for healthcare data handling and audit trails |
 | **Impact** | Lowers the compliance barrier for shipping healthcare AI |
-| **Repository** | [celias-ai](https://github.com/SanjeetPersonal/celias-ai) |
+| **Repository** | [celias-ai](https://github.com/SanjeetJayaseelan/celias-ai) |
 
 Founding project — turning the messy, high-stakes work of healthcare AI compliance into structured, reusable infrastructure.
 
@@ -154,7 +154,7 @@ Self-contained framework that runs **1,000+ structured tests** against any URL.
 | **Performance** | UI, performance, load & browser-compat coverage in one run |
 | **Security** | Dedicated security, auth, cookie & error modules |
 | **Impact** | One command → full production-readiness report for any site |
-| **Repository** | [Soak-Test](https://github.com/SanjeetPersonal/Soak-Test) |
+| **Repository** | [Soak-Test](https://github.com/SanjeetJayaseelan/Soak-Test) |
 
 Modules span UI, performance, accessibility, security, API, SEO, mobile, content, forms, navigation, auth, errors, browser compatibility, load, links, media, cookies, and meta.
 
@@ -174,7 +174,7 @@ Geospatial web application mapping emergency medical response gaps across rural 
 | **Performance** | Client-side rendered response-gap mapping |
 | **Security** | Public, read-only civic data |
 | **Impact** | Surfaces underserved regions for emergency planning |
-| **Repository** | [rural-ems-response-gap-map](https://github.com/SanjeetPersonal/rural-ems-response-gap-map) |
+| **Repository** | [rural-ems-response-gap-map](https://github.com/SanjeetJayaseelan/rural-ems-response-gap-map) |
 
 Uses public data to visualize where emergency medical coverage falls short — a decision-support tool for civic and public-health planning.
 
@@ -194,7 +194,7 @@ AI particle simulator — a **20,000+ particle** 3D swarm with formations, a tex
 | **Performance** | GPU-accelerated 3D swarm rendering |
 | **Security** | Fully client-side, no data collection |
 | **Impact** | Interactive creative-coding playground |
-| **Repository** | [ParticleDisplay](https://github.com/SanjeetPersonal/ParticleDisplay) |
+| **Repository** | [ParticleDisplay](https://github.com/SanjeetJayaseelan/ParticleDisplay) |
 
 A performance-focused creative engine: tens of thousands of particles animating into formations and text, with live editing tools built in.
 
@@ -214,7 +214,7 @@ Web app that visualizes known early-warning signs and risk factors for **Alzheim
 | **Performance** | Instant client-side risk profiling |
 | **Security** | No PII stored — inputs stay in-browser |
 | **Impact** | Encourages early conversations with doctors |
-| **Repository** | [ClearMind](https://github.com/SanjeetPersonal/ClearMind) |
+| **Repository** | [ClearMind](https://github.com/SanjeetJayaseelan/ClearMind) |
 
 Built on published NIH / Alzheimer's Association research to turn risk factors — age, genetics, lifestyle, cognitive patterns — into an approachable educational tool.
 
@@ -309,10 +309,10 @@ Applied machine-learning research on model generalization in clinical data.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanjeetPersonal&show_icons=true&count_private=true&hide_border=true&title_color=8B5CF6&icon_color=A78BFA&text_color=c9d1d9&bg_color=0d1117" />
-<img width="49%" src="https://streak-stats.demolab.com?user=SanjeetPersonal&hide_border=true&background=0d1117&stroke=8B5CF6&ring=8B5CF6&fire=A78BFA&currStreakLabel=8B5CF6&sideNums=c9d1d9&currStreakNum=c9d1d9&dates=8b949e&sideLabels=c9d1d9" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanjeetJayaseelan&show_icons=true&count_private=true&hide_border=true&title_color=8B5CF6&icon_color=A78BFA&text_color=c9d1d9&bg_color=0d1117" />
+<img width="49%" src="https://streak-stats.demolab.com?user=SanjeetJayaseelan&hide_border=true&background=0d1117&stroke=8B5CF6&ring=8B5CF6&fire=A78BFA&currStreakLabel=8B5CF6&sideNums=c9d1d9&currStreakNum=c9d1d9&dates=8b949e&sideLabels=c9d1d9" />
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanjeetPersonal&layout=compact&hide_border=true&title_color=8B5CF6&text_color=c9d1d9&bg_color=0d1117&langs_count=8" />
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanjeetJayaseelan&layout=compact&hide_border=true&title_color=8B5CF6&text_color=c9d1d9&bg_color=0d1117&langs_count=8" />
 
 </div>
 
@@ -322,7 +322,7 @@ Applied machine-learning research on model generalization in clinical data.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=SanjeetPersonal&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=SanjeetJayaseelan&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" width="100%" />
 
 </div>
 
@@ -332,7 +332,7 @@ Applied machine-learning research on model generalization in clinical data.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SanjeetPersonal&bg_color=0d1117&color=8B5CF6&line=A78BFA&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SanjeetJayaseelan&bg_color=0d1117&color=8B5CF6&line=A78BFA&point=ffffff&area=true&hide_border=true" width="100%" />
 
 </div>
 
@@ -342,7 +342,7 @@ Applied machine-learning research on model generalization in clinical data.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SanjeetPersonal/SanjeetPersonal/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/SanjeetJayaseelan/SanjeetJayaseelan/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
@@ -380,7 +380,7 @@ open_to:
 <a href="https://www.linkedin.com/in/sanjeet-jayaseelan-0a8339392/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" />
 </a>
-<a href="https://github.com/SanjeetPersonal">
+<a href="https://github.com/SanjeetJayaseelan">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
 </a>
 <a href="https://sanjeetjayaseelan.com">
@@ -398,6 +398,3 @@ open_to:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,12,27&height=120&section=footer" width="100%" />
 
 </div>
-
-
-<!-- refreshed -->
