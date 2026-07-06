@@ -398,3 +398,4 @@ open_to:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,12,27&height=120&section=footer" width="100%" />
 
 </div>
+
